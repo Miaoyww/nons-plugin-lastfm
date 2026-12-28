@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "page": { "mode": "custom", "pageId": "settings" },
+  "fields": [
+    {
+      "key": "nowPlaying",
+      "title": "上报正在播放",
+      "description": "开始实际播放一首歌时更新 Last.fm 个人主页上的正在播放状态。",
+      "schema": { "type": "boolean" },
+      "default": true,
+      "apply": "live",
+      "group": "同步内容",
+      "editor": { "kind": "switch" }
+    },
+    {
+      "key": "scrobble",
+      "title": "记录听歌历史",
+      "description": "按 Last.fm 的最短收听规则记录曲目：超过 30 秒的歌曲至少实际播放一半或 4 分钟。",
+      "schema": { "type": "boolean" },
+      "default": true,
+      "apply": "live",
+      "group": "同步内容",
+      "editor": { "kind": "switch" }
+    }
+  ]
+}

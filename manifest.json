@@ -1,0 +1,20 @@
+{
+  "id": "lastfm",
+  "name": "Last.fm",
+  "description": "将当前播放和符合条件的收听进度同步到 Last.fm。",
+  "authors": [{ "name": "NonsPlayer", "link": "https://github.com/Miaoyww" }],
+  "repository": "https://github.com/Miaoyww/nons-plugin-lastfm",
+  "version": "1.0.0",
+  "backend": "backend.wasm",
+  "frontend": "ui.mjs",
+  "configuration": "configuration.json",
+  "permissions": ["ui", "config", "player:read", "secrets", "storage"],
+  "engines": {
+    "app": "^1.0.0",
+    "pluginApi": "^3.2.0",
+    "uiApi": "^3.2.0"
+  },
+  "contributes": {
+    "pages": [{ "id": "settings", "path": "/settings", "export": "SettingsPage" }]
+  }
+}
